@@ -1,6 +1,6 @@
 |Name|Android|iPhone / iPad|Windows|
 |:-:|:-:|:-:|:-:|
-|AdGuard|[.link](https://appgallery.cloud.huawei.com/appdl/C100864361)|[App Store](https://apps.apple.com/app/adguard/id1047223162)||
+|AdGuard|[.link](https://appgallery.cloud.huawei.com/appdl/C100864361)|[App Store](https://apps.apple.com/app/adguard/id1047223162)|[Chrome](https://chromewebstore.google.com/detail/adguard/bgnkhhnnamicmpeenaelnjfhikgbkllg)|
 |AppBazar|[.link](https://appbazar.am/apk)|||
 |AppGallery|[.link](https://appgallery.cloud.huawei.com/appdl/C27162)|||
 |GetApps||||
